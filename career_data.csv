@@ -1,0 +1,17 @@
+career,skills
+Data Scientist,python, statistics, machine learning, data analysis, pandas, numpy
+Web Developer,html, css, javascript, frontend, backend, react, node
+Mobile App Developer,android, ios, flutter, kotlin, swift, mobile ui
+Database Administrator,sql, mysql, postgresql, performance tuning, backup, restore
+Cybersecurity Analyst,network security, penetration testing, cryptography, incident response
+AI Researcher,deep learning, neural networks, tensorflow, pytorch, research papers
+UX Designer,ui, ux, wireframing, figma, user research, prototyping
+Business Analyst,requirements gathering, stakeholder communication, data analysis, excel, powerbi
+DevOps Engineer,ci/cd, docker, kubernetes, aws, automation, monitoring
+QA Engineer,testing, selenium, manual testing, automation, test cases
+
+Data Engineer,python, spark, data pipelines, aws, sql, airflow
+Frontend Developer,html, css, javascript, react, vue, responsive design
+Product Manager,roadmapping, stakeholder management, analytics, communication
+Blockchain Developer,solidity, smart contracts, web3, ethereum, decentralized apps
+Embedded Systems Engineer,c, microcontrollers, avr, stm32, realtime systems, hardware
